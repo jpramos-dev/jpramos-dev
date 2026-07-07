@@ -10,7 +10,7 @@ SQL Developer • Data Engineering • Business Intelligence
 
 My experience also includes Business Intelligence, dashboard development, Python automation, and data analysis.
 
-![](https://komarev.com/ghpvc/?username=jpramos-dev&label=Profile%20Views&color=0e75b6&style=flat)
+![](https://komarev.com/ghpvc/?username=jpramos-dev&label=Profile+Views&color=0e75b6&style=for-the-badge)
 
 ## 📫 Contact
 
@@ -18,15 +18,8 @@ My experience also includes Business Intelligence, dashboard development, Python
 
 ## 🌐 Connect with Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/joaopedroz/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-
-  <a href="https://medium.com/@joaopedrodesouzaramos" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium" height="30" width="40" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopedroz/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@joaopedrodesouzaramos)
 
 ## 🛠️ Tech Stack
 
