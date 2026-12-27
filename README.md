@@ -32,7 +32,7 @@
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg" width="48" height="48" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
     <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/ffffff" /><img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" alt="Pandas" /></picture><br /><sub>Pandas</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="48" height="48" alt="Apache Airflow" /><br /><sub>Airflow</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/dbt/FF694B" width="48" height="48" alt="dbt" /><br /><sub>dbt</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/dbt-icon.svg" width="48" height="48" alt="dbt" /><br /><sub>dbt</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" /><br /><sub>Docker</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /><br /><sub>AWS</sub></td>
   </tr>
