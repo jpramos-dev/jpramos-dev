@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Jo%C3%A3o%20Pedro%20Ramos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineering%20%E2%80%A2%20SQL%20Developer%20%E2%80%A2%20Python%20%26%20.NET&descAlignY=56&descSize=16" alt="João Pedro Ramos — Data Engineering, SQL Developer, Python and .NET" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Jo%C3%A3o%20Pedro%20Ramos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineering%20%7C%20SQL%20Developer%20%7C%20Python%20and%20.NET&descAlignY=56&descSize=16" alt="João Pedro Ramos — Data Engineering, SQL Developer, Python and .NET" width="100%" />
 </p>
 
 <h2 align="center">Olá 👋 I'm João Pedro Ramos</h2>
@@ -30,11 +30,11 @@
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" /><br /><sub>Python</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="SQL Server" /><br /><sub>SQL Server</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg" width="48" height="48" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-plain.svg" width="48" height="48" alt="Pandas" /><br /><sub>Pandas</sub></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-plain.svg" width="48" height="48" alt="Apache Airflow" /><br /><sub>Airflow</sub></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbt/dbt-plain.svg" width="48" height="48" alt="dbt" /><br /><sub>dbt</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" /><br /><sub>Pandas</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="48" height="48" alt="Apache Airflow" /><br /><sub>Airflow</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbt/dbt-original.svg" width="48" height="48" alt="dbt" /><br /><sub>dbt</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" /><br /><sub>Docker</sub></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="48" height="48" alt="AWS" /><br /><sub>AWS</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="AWS" /><br /><sub>AWS</sub></td>
   </tr>
   <tr>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" width="48" height="48" alt="Grafana" /><br /><sub>Grafana</sub></td>
@@ -44,7 +44,7 @@
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" width="48" height="48" alt="Seaborn" /><br /><sub>Seaborn</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-plain.svg" width="48" height="48" alt="Streamlit" /><br /><sub>Streamlit</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" width="48" height="48" alt="Selenium" /><br /><sub>Selenium</sub></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-plain.svg" width="48" height="48" alt="Cypress" /><br /><sub>Cypress</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" width="48" height="48" alt="Cypress" /><br /><sub>Cypress</sub></td>
   </tr>
 </table>
 
