@@ -1,20 +1,19 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Jo%C3%A3o%20Pedro%20Ramos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SQL%20Developer%20%E2%80%A2%20Data%20Engineering%20%E2%80%A2%20Business%20Intelligence&descAlignY=56&descSize=16" alt="João Pedro Ramos — SQL Developer, Data Engineering, Business Intelligence" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Jo%C3%A3o%20Pedro%20Ramos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineering%20%E2%80%A2%20SQL%20Developer%20%E2%80%A2%20Python%20%26%20.NET&descAlignY=56&descSize=16" alt="João Pedro Ramos — Data Engineering, SQL Developer, Python and .NET" width="100%" />
 </p>
 
 <h2 align="center">Olá 👋 I'm João Pedro Ramos</h2>
 
 <p align="center">
-  SQL Developer at <b>Elaw</b>, building and optimizing SQL Server solutions that support critical business processes — high-performance stored procedures, complex query optimization, data processing and validation, and monitoring of critical services with Grafana. My experience also spans Business Intelligence, dashboard development, Python automation and data analysis, and I'm now deepening my focus on <b>Data Engineering</b>: pipelines, data quality and analytics-ready data.
+  Data-focused <b>SQL Developer</b> at <b>Elaw</b>, where I build and optimize SQL Server solutions and maintain and troubleshoot <b>ASP.NET</b> backend services in production, monitoring them with Grafana. My main focus is <b>Data Engineering</b> — reliable pipelines, data quality and analytics-ready data with Python, Airflow, PostgreSQL and dbt. A background in BI and data analysis helps me build data products that answer real business questions.
 </p>
 
 ### 💫 About Me
 
+- 🛠️ Building data pipelines with **Python, Airflow, PostgreSQL and dbt**, containerized with **Docker**
+- 💼 At **Elaw**: SQL Server performance and reliability, plus maintenance and troubleshooting of **ASP.NET** backend services
 - 🎓 Degree in **Systems Analysis and Development** from UNINTER
-- 💼 Currently working as an **SQL Developer**, focused on performance, reliability and clean data workflows in production
-- 🛠️ Building data pipelines with **Airflow, PostgreSQL and dbt**, containerized with **Docker**
-- 💬 Ask me about **SQL Server, PostgreSQL, Python, Airflow and dbt**
-- 🌱 Currently sharpening my **.NET / C#** backend skills alongside data engineering
+- 💬 Ask me about **Data Engineering, SQL Server, PostgreSQL, Python, Airflow and dbt**
 
 ### 📫 Reach Me On
 
@@ -24,32 +23,47 @@
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Languages & Tools
 
-**Data Engineering & Analysis**
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" /><br /><sub>Python</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="SQL Server" /><br /><sub>SQL Server</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg" width="48" height="48" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-plain.svg" width="48" height="48" alt="Pandas" /><br /><sub>Pandas</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-plain.svg" width="48" height="48" alt="Apache Airflow" /><br /><sub>Airflow</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbt/dbt-plain.svg" width="48" height="48" alt="dbt" /><br /><sub>dbt</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" /><br /><sub>Docker</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="48" height="48" alt="AWS" /><br /><sub>AWS</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" width="48" height="48" alt="Grafana" /><br /><sub>Grafana</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48" alt="Git" /><br /><sub>Git</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" /><br /><sub>C#</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" alt=".NET" /><br /><sub>.NET</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" width="48" height="48" alt="Seaborn" /><br /><sub>Seaborn</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-plain.svg" width="48" height="48" alt="Streamlit" /><br /><sub>Streamlit</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" width="48" height="48" alt="Selenium" /><br /><sub>Selenium</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-plain.svg" width="48" height="48" alt="Cypress" /><br /><sub>Cypress</sub></td>
+  </tr>
+</table>
 
+### 💻 Tech Stack
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)](https://airflow.apache.org/)
 [![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)](https://www.getdbt.com/)
-[![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)](https://seaborn.pydata.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
-
-**Cloud, Infrastructure & Observability**
-
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
 [![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)](https://grafana.com/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-
-**Development**
-
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-
-**Testing & Quality**
-
+[![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)](https://seaborn.pydata.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)](https://www.selenium.dev/)
 [![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)](https://www.cypress.io/)
 
